@@ -1,0 +1,7 @@
+handle.exe -a -p WeChat.exe | findstr "Mutant.*"
+
+handle64.exe -a -p WXWork.exe | findstr "Mutant.*"
+
+handle64.exe -c 句柄ID -y -p PID
+handle64.exe -c 2F0 -y -p WXWork.exe
+handle64.exe -c 2F4 -y -p WXWork.exe
